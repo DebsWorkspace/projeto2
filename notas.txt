@@ -1,2 +1,5 @@
 Linha 1
+#linha2 corrigida manualmente
 linha2- branch funcionalidade1
+linha 3 - branch funcionalidade2 # corrigida após o conflito de merge
+
